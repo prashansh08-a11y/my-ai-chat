@@ -1,2 +1,13 @@
+[project]
+name = "my-ai-chat"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "openai",
+  "python-dotenv",
+  "httpx",
+]
+
 [tool.vercel]
 entrypoint = "api.index:app"
