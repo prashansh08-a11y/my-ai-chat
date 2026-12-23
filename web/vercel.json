@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://my-ai-chat-api.vercel.app/api/:path*"
+    }
+  ]
+}
